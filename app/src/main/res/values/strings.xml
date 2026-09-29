@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bihar Seva</string>
+    <string name="app_tagline">RTPS Bihar Citizen Certificate Solution</string>
+    <string name="niwas_praman_patra">निवास प्रमाण पत्र (Residence)</string>
+    <string name="aay_praman_patra">आय प्रमाण पत्र (Income)</string>
+    <string name="jati_praman_patra">जाति प्रमाण पत्र (Caste)</string>
+    <string name="ncl_praman_patra">क्रीमी लेयर रहित (NCL)</string>
+    <string name="ews_praman_patra">ई.डब्ल्यू.एस. (EWS)</string>
+    <string name="character_praman_patra">चरित्र प्रमाण पत्र (Character)</string>
+</resources>
